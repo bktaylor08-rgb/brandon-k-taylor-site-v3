@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+export const metadata = { title: "Events" };
+export default function Page(){return <><PageHero eyebrow="Join us in the community" title="Events" copy="Find upcoming meetings, voter-engagement opportunities, community gatherings, and public events."/><section className="pageShell"><div className="pageGrid"><article className="pageCard"><h2>September 19, 2026</h2><h3>SDEC Meeting & Johnson-Jordan Dinner</h3><p>Embassy Suites by Hilton Grapevine DFW Airport North, Grapevine, Texas.</p></article><article className="pageCard"><h2>August 13-15, 2026</h2><h3>Summer DNC Meeting</h3><p>Hilton Austin, 500 E. 4th Street, Austin, Texas.</p></article></div></section></>}

@@ -1,0 +1,534 @@
+.page {
+  background: #ffffff;
+  color: #10213a;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #071b33 0%, #123b68 100%);
+  color: white;
+  padding: 7rem 1.5rem 5rem;
+}
+
+.heroBackdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.12), transparent 30%),
+    linear-gradient(120deg, transparent 50%, rgba(183, 28, 28, 0.22));
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.eyebrow,
+.sectionLabel {
+  margin: 0 0 0.75rem;
+  color: #b8202e;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #ffffff;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  line-height: 0.98;
+}
+
+.tagline {
+  margin: 1.2rem 0 0;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 700;
+}
+
+.intro {
+  max-width: 720px;
+  margin: 1rem 0 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.storySection,
+.section,
+.actionSection,
+.lookingAhead,
+.cta {
+  padding: 5rem 1.5rem;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.45fr) minmax(260px, 0.9fr);
+  gap: 2.25rem;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  align-items: start;
+}
+
+.portraitWrap {
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 20px 55px rgba(8, 27, 51, 0.18);
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.storyCopy h2,
+.sectionHeader h2,
+.detailCard h2,
+.lookingAhead h2,
+.cta h2,
+.glance h2 {
+  margin: 0;
+  color: #0c2c50;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.1;
+}
+
+.storyCopy p,
+.centeredCopy,
+.lookingAhead p,
+.cta p,
+.commitmentCard p,
+.detailCard p {
+  color: #43546a;
+  line-height: 1.75;
+}
+
+.redRule {
+  width: 72px;
+  height: 4px;
+  margin: 1rem 0 1.5rem;
+  background: #b8202e;
+}
+
+.glance {
+  overflow: hidden;
+  border: 1px solid #d9e1ea;
+  border-radius: 1rem;
+  background: #f7f9fc;
+  box-shadow: 0 15px 40px rgba(8, 27, 51, 0.08);
+}
+
+.glance h2 {
+  padding: 1.4rem;
+  background: #0c2c50;
+  color: #ffffff;
+  font-size: 1.45rem;
+}
+
+.glance dl {
+  margin: 0;
+}
+
+.glanceRow {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #dfe6ee;
+}
+
+.glanceRow:last-child {
+  border-bottom: 0;
+}
+
+.glanceRow dt {
+  margin-bottom: 0.28rem;
+  color: #0c2c50;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.glanceRow dd {
+  margin: 0;
+  color: #43546a;
+  line-height: 1.5;
+}
+
+.principle {
+  color: #b8202e !important;
+  font-weight: 800;
+}
+
+.section {
+  background: #f6f8fb;
+}
+
+.sectionHeader {
+  width: min(1120px, 100%);
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.commitmentGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.commitmentCard {
+  border: 1px solid #dfe5ec;
+  border-radius: 1rem;
+  background: #ffffff;
+  padding: 1.7rem;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(8, 27, 51, 0.06);
+}
+
+.iconCircle {
+  display: inline-grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 999px;
+  background: #eef2f7;
+  color: #b8202e;
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+
+.commitmentCard h3,
+.credentialGroup h3,
+.valueItem h3 {
+  color: #0c2c50;
+}
+
+.detailsSection {
+  padding: 5rem 1.5rem;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.detailCard {
+  border: 1px solid #dfe5ec;
+  border-radius: 1rem;
+  padding: 1.8rem;
+  background: #ffffff;
+  box-shadow: 0 14px 40px rgba(8, 27, 51, 0.07);
+}
+
+.detailCard h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 1.6rem;
+  list-style: none;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  bottom: 0.45rem;
+  left: 0.32rem;
+  width: 2px;
+  background: #ccd6e1;
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 1.3rem 0.8rem;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.32rem;
+  left: -1.46rem;
+  width: 0.72rem;
+  height: 0.72rem;
+  border-radius: 999px;
+  background: #b8202e;
+  box-shadow: 0 0 0 4px #f4dadd;
+}
+
+.timeline strong,
+.timeline span {
+  display: block;
+}
+
+.timeline strong {
+  color: #0c2c50;
+}
+
+.timeline span {
+  margin-top: 0.25rem;
+  color: #657386;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.credentialGroup {
+  padding: 0 0 1rem;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.credentialGroup:last-child {
+  border-bottom: 0;
+}
+
+.credentialGroup h3 {
+  margin-bottom: 0.45rem;
+  font-size: 1rem;
+}
+
+.credentialGroup p {
+  margin: 0.35rem 0;
+}
+
+.valuesList {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.valueItem {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+}
+
+.valueItem > span {
+  color: #b8202e;
+}
+
+.valueItem h3,
+.valueItem p {
+  margin-top: 0;
+}
+
+.actionSection {
+  background: #f6f8fb;
+}
+
+.centeredCopy {
+  width: min(760px, 100%);
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: min(1050px, 100%);
+  margin: 0 auto;
+}
+
+.photoGrid figure {
+  overflow: hidden;
+  margin: 0;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 14px 38px rgba(8, 27, 51, 0.1);
+}
+
+.photoGrid img {
+  display: block;
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+.photoGrid figcaption {
+  padding: 1rem 1.2rem;
+  color: #0c2c50;
+  font-weight: 800;
+}
+
+.lookingAhead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 3rem;
+  align-items: end;
+  width: min(1100px, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+.closingStatement {
+  color: #0c2c50 !important;
+  font-size: 1.18rem;
+  font-weight: 800;
+}
+
+.signature {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.78;
+}
+
+.cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto;
+  gap: 2rem;
+  align-items: center;
+  background: #0c2c50;
+  color: white;
+}
+
+.cta > div:first-child {
+  width: min(720px, 100%);
+  justify-self: end;
+}
+
+.cta h2 {
+  color: #ffffff;
+}
+
+.cta p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ctaButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-self: start;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.75rem 1.1rem;
+  border: 2px solid transparent;
+  border-radius: 0.45rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.primary {
+  background: #b8202e;
+  color: white;
+}
+
+.secondary {
+  background: #ffffff;
+  color: #0c2c50;
+}
+
+.outline {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+@media (max-width: 1050px) {
+  .storyGrid {
+    grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  .glance {
+    grid-column: 1 / -1;
+  }
+
+  .glance dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .commitmentGrid,
+  .detailsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detailsGrid .detailCard:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .cta {
+    grid-template-columns: 1fr;
+  }
+
+  .cta > div:first-child,
+  .ctaButtons {
+    justify-self: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 5rem;
+  }
+
+  .storySection,
+  .section,
+  .actionSection,
+  .lookingAhead,
+  .cta,
+  .detailsSection {
+    padding: 3.5rem 1rem;
+  }
+
+  .storyGrid,
+  .commitmentGrid,
+  .detailsGrid,
+  .photoGrid,
+  .lookingAhead {
+    grid-template-columns: 1fr;
+  }
+
+  .storyGrid {
+    gap: 1.5rem;
+  }
+
+  .portraitWrap {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .glance dl {
+    grid-template-columns: 1fr;
+  }
+
+  .detailsGrid .detailCard:last-child {
+    grid-column: auto;
+  }
+
+  .photoGrid img {
+    height: 240px;
+  }
+
+  .lookingAhead {
+    width: 100%;
+  }
+
+  .signature {
+    max-width: 340px;
+    margin-left: auto;
+  }
+
+  .ctaButtons {
+    justify-content: center;
+  }
+}

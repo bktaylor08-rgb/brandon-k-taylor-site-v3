@@ -1,0 +1,760 @@
+:root{--navy:#071f52;--deep:#02163d;--red:#c40e1c;--cream:#fffaf1;--ink:#0c1832;--line:#d9dee9;--muted:#5a6475}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}p{line-height:1.55}.skipLink{position:absolute;left:-9999px;top:0;background:#fff;color:#000;padding:12px;z-index:99}.skipLink:focus{left:12px;top:12px}.siteHeader{height:72px;display:flex;align-items:center;gap:28px;padding:0 4vw;background:linear-gradient(90deg,#f9f1e5 0%,#0a214c 45%);position:sticky;top:0;z-index:20;box-shadow:0 2px 12px #0002}.brand{display:flex;align-items:center;gap:12px;min-width:285px}.brand strong{font-family:Georgia,serif;font-size:18px}.brand small{display:block;color:#9d0c18;letter-spacing:1.5px;margin-top:3px}.monogram{font-family:Georgia,serif;font-size:34px;font-weight:800;color:var(--navy);letter-spacing:-7px;padding-right:8px}.siteHeader nav{display:flex;gap:24px;flex:1;justify-content:center;color:#fff;text-transform:uppercase;font-size:13px;font-weight:700}.siteHeader nav a:hover,.siteHeader nav a:focus-visible{color:#ffcad0}.button{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;padding:14px 20px;text-transform:uppercase;font-weight:800;font-size:13px;border:0;cursor:pointer}.red{background:var(--red);color:#fff}.navy{background:var(--navy);color:#fff}.outline{background:#fff;color:var(--navy);border:1px solid var(--navy)}.navButton{padding:12px 18px}.hero{min-height:650px;position:relative;overflow:hidden;display:grid;grid-template-columns:53% 47%;background:linear-gradient(100deg,#fff8eb 0%,#fff4df 42%,#17365f 100%)}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 53% 30%,#ffcb77aa,transparent 28%),linear-gradient(150deg,transparent 0 45%,#c95f1633 45% 55%,transparent 55%);opacity:.9}.heroGlow{position:absolute;left:37%;top:40px;width:300px;height:520px;background:linear-gradient(180deg,#244d79,#d78b35);clip-path:polygon(44% 0,60% 0,67% 42%,95% 42%,100% 100%,0 100%,8% 50%,35% 50%);opacity:.42}.heroCopy{position:relative;z-index:2;padding:68px 4vw}.eyebrow{font-family:Georgia,serif;font-size:46px;line-height:1.03;font-weight:700;margin:0 0 6px;color:var(--navy)}.hero h1{font-family:Georgia,serif;font-size:56px;line-height:.98;margin:0;color:var(--navy)}.hero h1 span{color:#b20f1a}.divider{height:20px;display:flex;align-items:center;gap:10px;color:var(--red)}.divider:before,.divider:after{content:"";height:1px;background:var(--red);width:130px}.roles{list-style:none;padding:0;margin:10px 0 12px;font-size:16px;line-height:1.7}.roles li:before{content:"★";display:inline-grid;place-items:center;background:var(--red);color:#fff;border-radius:50%;width:21px;height:21px;margin-right:10px;font-size:11px}.hero h2{font-family:Georgia,serif;font-size:39px;font-style:italic;margin:12px 0 4px;color:var(--navy)}.hero h2 span{color:var(--red)}.mission{max-width:560px;margin:0 0 18px}.actions{display:flex;gap:14px;flex-wrap:wrap}.heroPortrait{position:relative;min-height:650px;overflow:hidden}.heroPortrait:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#0c2a5c 0 45%,#fff 45% 52%,#c51624 52%);opacity:.65}.heroPortrait img{object-fit:cover;object-position:50% 28%;clip-path:polygon(7% 0,100% 0,100% 100%,0 100%)}.flagStar{position:absolute;right:8%;top:7%;z-index:2;color:#fff;font-size:100px;opacity:.9}.deskAndPriorities{display:grid;grid-template-columns:28% 72%;padding:16px 3.5vw 10px;gap:12px}.card,.panel,.leadership,.pageCard{border:1px solid var(--line);border-radius:8px;background:#fff}.desk{padding:20px}.desk h3,.sectionHeading h3,.resources h3{color:var(--navy);text-transform:uppercase;margin:0}.desk h3{color:var(--red);font-size:21px;border-bottom:1px solid #e7a4aa;padding-bottom:8px}.signature{font-family:cursive;font-size:29px;color:#1741a5;margin:15px 0 2px}.desk small{display:block;margin-top:4px}.priorityGrid{display:grid;grid-template-columns:repeat(4,1fr)}.priority{text-align:center;padding:16px 18px;border-right:1px solid var(--line)}.priority:last-child{border-right:0}.roundIcon{width:58px;height:58px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;margin:0 auto 13px;font-weight:900;font-size:20px}.priority:nth-child(even) .roundIcon{background:var(--red)}.priority h3{font-size:15px;text-transform:uppercase;color:var(--navy);min-height:38px}.priority p{font-size:13px;min-height:75px}.priority a,.sectionHeading a,.newsItem a{color:var(--red);font-weight:700;font-size:12px}.contentGrid{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:12px;padding:10px 3.5vw}.panel{padding:15px}.sectionHeading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:8px}.newsItem{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid #eee}.newsItem:last-child{border-bottom:0}.newsThumb{border-radius:4px;background:linear-gradient(135deg,#9e6e3e,#152f55);min-height:76px}.newsItem h4,.event h4{margin:3px 0;color:var(--navy);font-size:14px}.newsItem p,.event p{font-size:12px;margin:3px 0}.newsItem small,.event small{font-size:10px;text-transform:uppercase}.event{display:grid;grid-template-columns:45px 1fr 48px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #eee}.dateBox{border:1px solid #ccd3df;text-align:center;border-radius:3px;overflow:hidden}.dateBox span{display:block;background:var(--red);color:#fff;font-size:10px;padding:3px}.dateBox strong{font-size:20px;color:var(--navy)}.rsvp{background:var(--navy);color:#fff;border-radius:3px;padding:8px 7px;font-size:10px;font-weight:bold;text-align:center}.event:nth-child(even) .rsvp{background:var(--red)}.resources{background:linear-gradient(145deg,#0b2a61,#03163b);color:#fff;border-radius:8px;padding:18px;text-align:center}.resources h3{color:#fff;border-bottom:1px solid #ffffff44;padding-bottom:10px}.resourceGrid{display:grid;grid-template-columns:1fr 1fr;text-align:left;margin:12px 0}.resourceGrid a{padding:14px 8px;border-bottom:1px solid #ffffff2c;font-size:12px}.resourceGrid a:nth-child(odd){border-right:1px solid #ffffff2c}.resourceGrid span{margin-right:8px;font-size:18px}.leadership{margin:10px 3.5vw 0;padding:12px}.photoGrid{display:grid;grid-template-columns:1fr 1.4fr;gap:12px}.photoGrid img{width:100%;height:230px;object-fit:cover;border-radius:5px}.newsletter{background:linear-gradient(100deg,#082454,#04163b);color:#fff;padding:15px 4vw;display:flex;justify-content:space-between;align-items:center;gap:30px}.newsletter strong{font-size:19px;text-transform:uppercase}.newsletter p{margin:2px 0;font-size:13px}.newsletter form{display:flex;gap:12px;flex:1;max-width:620px}.newsletter input{flex:1;padding:15px;border-radius:4px;border:0}footer{background:#03163c;color:#fff}.footerTop{display:grid;grid-template-columns:1.5fr .7fr .7fr 1.1fr;gap:40px;padding:24px 4vw}.footerTop h4{margin:0 0 8px;text-transform:uppercase}.footerTop a,.footerTop p{display:block;font-size:12px;margin:5px 0}.footerBrand{display:flex;gap:18px;align-items:flex-start}.footerBottom{background:var(--red);display:flex;justify-content:space-between;padding:10px 4vw;font-size:11px}.pageHero{padding:70px 6vw;background:linear-gradient(110deg,#fff8eb,#f7efe2 55%,#0b285a);min-height:300px}.pageHero h1{font:700 54px/1.05 Georgia,serif;color:var(--navy);max-width:850px;margin:8px 0}.pageHero>p:last-child{max-width:720px;font-size:18px}.eyebrowSmall{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:.08em}.pageShell{padding:44px 6vw 70px;max-width:1200px;margin:auto}.pageGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.pageCard{padding:24px}.pageCard h2,.pageCard h3{color:var(--navy)}.pageCard p{color:var(--muted)}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.formGrid label{font-weight:700;font-size:14px}.formGrid input,.formGrid textarea,.formGrid select{width:100%;padding:13px;border:1px solid #bbc4d2;border-radius:4px;margin-top:6px;font:inherit}.formGrid .full{grid-column:1/-1}.galleryGrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.galleryGrid img{width:100%;height:420px;object-fit:cover;border-radius:8px}.legal{max-width:850px}.srOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:1050px){.siteHeader nav{display:none}.siteHeader{justify-content:space-between}.hero{grid-template-columns:1fr}.heroPortrait{min-height:480px}.deskAndPriorities{grid-template-columns:1fr}.contentGrid{grid-template-columns:1fr}.footerTop{grid-template-columns:1fr 1fr}.heroCopy{padding-bottom:30px}.pageGrid{grid-template-columns:1fr}}@media(max-width:700px){.siteHeader{height:auto;padding:12px 18px}.brand{min-width:0}.brand strong{font-size:14px}.brand small{font-size:9px}.navButton{display:none}.heroCopy{padding:44px 22px}.eyebrow{font-size:29px}.hero h1{font-size:42px}.heroPortrait{min-height:420px}.priorityGrid{grid-template-columns:1fr 1fr}.priority:nth-child(2){border-right:0}.deskAndPriorities,.contentGrid{padding-left:16px;padding-right:16px}.photoGrid,.galleryGrid{grid-template-columns:1fr}.galleryGrid img{height:300px}.newsletter{flex-direction:column;align-items:flex-start}.newsletter form{width:100%;flex-direction:column}.footerTop{grid-template-columns:1fr}.footerBottom{flex-direction:column;gap:6px}.actions .button{flex:1}.resourceGrid{grid-template-columns:1fr}.resourceGrid a:nth-child(odd){border-right:0}.pageHero h1{font-size:40px}.formGrid{grid-template-columns:1fr}.formGrid .full{grid-column:auto}}
+
+/* Homepage logo and Houston skyline */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 252, 246, 0.98) 0%,
+      rgba(255, 252, 246, 0.93) 38%,
+      rgba(255, 252, 246, 0.48) 63%,
+      rgba(7, 31, 74, 0.16) 100%
+    ),
+    url("/images/houston-skyline.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.heroLogo {
+  display: block;
+  width: clamp(180px, 24vw, 320px);
+  height: auto;
+  margin-bottom: 1.25rem;
+  object-fit: contain;
+}
+
+.heroCopy,
+.heroPortrait {
+  position: relative;
+  z-index: 2;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      circle at 74% 32%,
+      rgba(255, 255, 255, 0.2),
+      transparent 34%
+    );
+}
+
+@media (max-width: 800px) {
+  .hero {
+    background-position: 58% center;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(255, 252, 246, 0.97) 0%,
+        rgba(255, 252, 246, 0.9) 56%,
+        rgba(7, 31, 74, 0.25) 100%
+      ),
+      url("/images/houston-skyline.jpg");
+  }
+
+  .heroLogo {
+    width: min(230px, 65vw);
+    margin-bottom: 1rem;
+  }
+}
+
+/* Upcoming Events */
+
+.eventGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: min(1120px, calc(100% - 2rem));
+  margin: 2rem auto 0;
+}
+
+.eventCard {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.75rem;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 14px 36px rgba(7, 31, 74, 0.08);
+}
+
+.eventCalendarIcon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #eef2f7;
+  font-size: 1.55rem;
+}
+
+.eventContent h3 {
+  margin: 0 0 0.6rem;
+  color: #071f4a;
+  font-size: 1.4rem;
+}
+
+.eventDate {
+  margin: 0 0 0.7rem;
+  color: #bd1725;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.eventLocation,
+.eventAddress,
+.eventDescription {
+  margin: 0.3rem 0;
+  color: #43546a;
+  line-height: 1.55;
+}
+
+.eventDescription {
+  margin-top: 0.8rem;
+  font-weight: 700;
+}
+
+.eventRsvpButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 1rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 5px;
+  background: #bd1725;
+  color: #ffffff;
+  font-weight: 800;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.eventRsvpButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(189, 23, 37, 0.22);
+}
+
+@media (max-width: 760px) {
+  .eventGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .eventCard {
+    grid-template-columns: 1fr;
+  }
+
+  .eventCalendarIcon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .eventRsvpButton {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   Coordinated homepage polish — July 2026
+   ========================================================= */
+
+.homeSection {
+  padding: 64px 3.5vw 28px;
+  background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+}
+
+.homeSectionHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 36px;
+  align-items: end;
+  width: min(1220px, 100%);
+  margin: 0 auto 24px;
+}
+
+.homeSectionHeader h2 {
+  margin: 3px 0 0;
+  color: var(--navy);
+  font: 700 clamp(30px, 4vw, 46px)/1.08 Georgia, serif;
+}
+
+.homeSectionHeader > p {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.sectionKicker {
+  margin: 0;
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sectionKickerLight {
+  color: #f4bbc0;
+}
+
+.hero {
+  min-height: 700px;
+  grid-template-columns: minmax(0, 54%) minmax(360px, 46%);
+  isolation: isolate;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 252, 246, 0.98) 0%,
+      rgba(255, 250, 241, 0.96) 33%,
+      rgba(255, 250, 241, 0.7) 51%,
+      rgba(4, 24, 56, 0.18) 72%,
+      rgba(4, 24, 56, 0.38) 100%
+    ),
+    url("/images/houston-skyline.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.hero::before {
+  z-index: -1;
+  opacity: 0.42;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.08), rgba(2,22,61,0.14)),
+    radial-gradient(circle at 18% 24%, rgba(255, 197, 105, 0.32), transparent 31%);
+}
+
+.heroGlow {
+  inset: 0;
+  left: 0;
+  top: 0;
+  width: auto;
+  height: auto;
+  clip-path: none;
+  opacity: 1;
+  background: radial-gradient(circle at 72% 26%, rgba(255,255,255,0.24), transparent 28%);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 38px 4vw 46px;
+}
+
+.heroLogo {
+  width: clamp(170px, 18vw, 245px);
+  max-height: 190px;
+  margin-bottom: 16px;
+  object-fit: contain;
+  object-position: left center;
+  mix-blend-mode: multiply;
+}
+
+.hero .eyebrow {
+  margin-bottom: 6px;
+  font-size: clamp(24px, 2.7vw, 38px);
+}
+
+.hero h1 {
+  font-size: clamp(50px, 6.1vw, 88px);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.hero .roles {
+  max-width: 650px;
+  font-size: clamp(14px, 1.25vw, 17px);
+}
+
+.hero .mission {
+  max-width: 650px;
+  font-size: clamp(15px, 1.25vw, 18px);
+}
+
+.hero .button {
+  min-height: 50px;
+  gap: 14px;
+  padding: 14px 23px;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(7,31,82,0.12);
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.hero .button:hover,
+.hero .button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 26px rgba(7,31,82,0.2);
+}
+
+.heroPortrait {
+  min-height: 700px;
+}
+
+.heroPortrait::before {
+  background: linear-gradient(120deg, rgba(7,31,82,0.08), rgba(7,31,82,0.3));
+  opacity: 0.42;
+}
+
+.heroPortrait img {
+  object-fit: cover;
+  object-position: 50% 25%;
+  clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%);
+  filter: drop-shadow(-18px 20px 30px rgba(0,0,0,0.19));
+}
+
+.flagStar {
+  right: 7%;
+  top: 5%;
+  font-size: 92px;
+  opacity: 0.72;
+}
+
+.deskAndPriorities {
+  grid-template-columns: minmax(285px, 0.8fr) minmax(0, 2.2fr);
+  gap: 20px;
+  width: min(1280px, calc(100% - 7vw));
+  margin: 0 auto;
+  padding: 30px 0 12px;
+}
+
+.card,
+.panel,
+.leadership {
+  border-radius: 14px;
+  box-shadow: 0 12px 34px rgba(7,31,82,0.07);
+}
+
+.desk {
+  padding: 25px;
+}
+
+.desk h3 {
+  margin-top: 5px;
+  font-size: 24px;
+}
+
+.deskSignature {
+  display: block;
+  width: min(260px, 90%);
+  height: auto;
+  margin: 15px 0 4px;
+  opacity: 0.82;
+  mix-blend-mode: multiply;
+}
+
+.priorityGrid {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(7,31,82,0.07);
+}
+
+.priority {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 25px 20px;
+}
+
+.priority h3 {
+  min-height: auto;
+  margin: 4px 0 8px;
+  font-size: 16px;
+}
+
+.priority p {
+  flex: 1;
+  color: var(--muted);
+}
+
+.contentGrid {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 22px;
+  width: min(1280px, 100%);
+  margin: 0 auto;
+  padding: 0;
+}
+
+.panel {
+  padding: 22px;
+}
+
+.sectionHeading {
+  gap: 22px;
+  padding-bottom: 13px;
+  margin-bottom: 16px;
+}
+
+.sectionHeading h3 {
+  font-size: 19px;
+}
+
+.newsList {
+  display: grid;
+  gap: 4px;
+}
+
+.newsItem {
+  grid-template-columns: 82px minmax(0,1fr);
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.newsThumb {
+  display: grid;
+  min-height: 82px;
+  place-items: center;
+  border-radius: 10px;
+  background: linear-gradient(145deg, var(--navy), #174b86);
+  color: rgba(255,255,255,0.92);
+  font: 800 26px/1 Georgia, serif;
+}
+
+.newsItem small {
+  color: var(--red);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.newsItem h4 {
+  margin: 4px 0 5px;
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.newsItem p {
+  margin: 0 0 7px;
+  color: var(--muted);
+}
+
+.eventGrid {
+  grid-template-columns: 1fr;
+  gap: 15px;
+  width: 100%;
+  margin: 0;
+}
+
+.eventCard {
+  grid-template-columns: 76px minmax(0,1fr);
+  gap: 17px;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: none;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.eventCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 26px rgba(7,31,74,0.1);
+}
+
+.eventCalendarIcon {
+  display: flex;
+  width: 76px;
+  height: 82px;
+  overflow: hidden;
+  flex-direction: column;
+  border-radius: 9px;
+  background: #f5f7fb;
+  box-shadow: inset 0 0 0 1px #dce3eb;
+}
+
+.eventMonth {
+  display: grid;
+  min-height: 27px;
+  place-items: center;
+  background: var(--red);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.eventDay {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  color: var(--navy);
+  font: 800 21px/1 Georgia, serif;
+}
+
+.eventContent h3 {
+  margin-bottom: 5px;
+  font-size: 19px;
+}
+
+.eventDate {
+  margin-bottom: 2px;
+  font-size: 15px;
+}
+
+.eventTime,
+.eventLocation,
+.eventAddress,
+.eventDescription {
+  margin: 3px 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.eventTime {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.eventDescription {
+  margin-top: 8px;
+  color: var(--red);
+}
+
+.eventRsvpButton {
+  min-height: 42px;
+  gap: 10px;
+  padding: 10px 18px;
+}
+
+.resourcesSection {
+  margin: 38px 3.5vw 0;
+  padding: 27px;
+  border-radius: 16px;
+  background: linear-gradient(130deg, #061b48 0%, #0b326b 100%);
+  color: #fff;
+  box-shadow: 0 16px 38px rgba(7,31,82,0.16);
+}
+
+.resourcesSection .sectionHeading {
+  border-color: rgba(255,255,255,0.17);
+}
+
+.resourcesSection .sectionHeading h3,
+.resourcesSection .sectionHeading a {
+  color: #fff;
+}
+
+.resourceGrid {
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 1px;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.15);
+}
+
+.resourceGrid .resourceCard {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 17px;
+  border: 0;
+  background: rgba(3,21,55,0.82);
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 160ms ease;
+}
+
+.resourceGrid .resourceCard:hover,
+.resourceGrid .resourceCard:focus-visible {
+  background: rgba(196,14,28,0.93);
+}
+
+.resourceGrid .resourceCard b {
+  font-size: 23px;
+}
+
+.leadership {
+  margin: 28px 3.5vw 0;
+  padding: 22px;
+}
+
+.photoGrid {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr);
+  gap: 17px;
+}
+
+.photoGrid figure {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 10px;
+  background: var(--navy);
+}
+
+.photoGrid img {
+  height: 310px;
+  border-radius: 0;
+  transition: transform 240ms ease;
+}
+
+.photoGrid figure:hover img {
+  transform: scale(1.025);
+}
+
+.photoGrid figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 30px 16px 13px;
+  background: linear-gradient(transparent, rgba(2,22,61,0.88));
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 1050px) {
+  .hero {
+    min-height: 680px;
+    grid-template-columns: minmax(0, 58%) minmax(300px, 42%);
+  }
+
+  .heroCopy {
+    padding-left: 3.5vw;
+    padding-right: 20px;
+  }
+
+  .heroPortrait {
+    min-height: 680px;
+  }
+
+  .deskAndPriorities {
+    grid-template-columns: 1fr;
+  }
+
+  .resourceGrid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    display: flex;
+    min-height: auto;
+    flex-direction: column;
+    background-position: 54% center;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(255,252,246,0.98) 0%,
+        rgba(255,250,241,0.94) 57%,
+        rgba(4,24,56,0.35) 100%
+      ),
+      url("/images/houston-skyline.jpg");
+  }
+
+  .heroCopy {
+    padding: 30px 22px 18px;
+  }
+
+  .heroLogo {
+    width: 185px;
+    max-height: 145px;
+  }
+
+  .hero .eyebrow {
+    font-size: 27px;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 12vw, 62px);
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  .heroPortrait {
+    width: 100%;
+    min-height: 470px;
+  }
+
+  .heroPortrait img {
+    object-position: 50% 20%;
+    clip-path: none;
+  }
+
+  .flagStar {
+    font-size: 70px;
+  }
+
+  .homeSection {
+    padding: 48px 16px 20px;
+  }
+
+  .homeSectionHeader {
+    display: block;
+  }
+
+  .homeSectionHeader > p {
+    margin-top: 10px;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .eventCard {
+    grid-template-columns: 68px minmax(0,1fr);
+  }
+
+  .eventCalendarIcon {
+    width: 68px;
+    height: 76px;
+  }
+}
+
+@media (max-width: 700px) {
+  .deskAndPriorities {
+    width: calc(100% - 32px);
+  }
+
+  .priorityGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .priority {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .priority:last-child {
+    border-bottom: 0;
+  }
+
+  .resourcesSection,
+  .leadership {
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+
+  .resourceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .photoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .photoGrid img {
+    height: 300px;
+  }
+}
+
+/* =========================================
+   PRIORITIES PAGE — CLEAN V3
+========================================= */
+.priorities-page{background:#fff;color:#10213a}.priorities-hero{position:relative;min-height:420px;display:grid;place-items:center;overflow:hidden;color:#fff;background:url('/images/houston-skyline.jpg') center 48%/cover no-repeat}.priorities-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,22,48,.94),rgba(4,22,48,.57)),linear-gradient(0deg,rgba(4,22,48,.35),transparent 55%)}.priorities-hero-inner{position:relative;z-index:1;width:min(1120px,calc(100% - 3rem));padding:5rem 0}.priorities-eyebrow,.priorities-label,.priorities-cta-eyebrow{margin:0 0 .75rem;font-size:.78rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.priorities-eyebrow{color:#fff}.priorities-label{color:#b8202e}.priorities-hero h1{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.5rem,8vw,7rem);line-height:.95}.priorities-hero-inner>p:last-child{max-width:760px;margin:1.25rem 0 0;color:rgba(255,255,255,.9);font-size:clamp(1.1rem,2vw,1.45rem);line-height:1.6}.priorities-intro,.priorities-overview,.priorities-details,.priorities-quote,.priorities-cta{padding:5rem 1.5rem}.priorities-intro-grid{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.4fr);gap:3.25rem;align-items:center;width:min(1120px,100%);margin:0 auto}.priorities-portrait-frame{overflow:hidden;border-radius:1rem;box-shadow:0 20px 55px rgba(8,27,51,.17)}.priorities-portrait{display:block;width:100%;height:auto;object-fit:cover}.priorities-intro-copy h2,.priorities-heading h2,.priorities-detail-copy h2,.priorities-cta h2{margin:0;color:#0b2b50;font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.08}.priorities-intro-copy p,.priorities-card p,.priorities-detail-copy p,.priorities-detail-copy li,.priorities-cta p{color:#43546a;line-height:1.75}.priorities-rule{width:76px;height:4px;margin:1.15rem 0 1.6rem;background:#b8202e}.priorities-emphasis{color:#0b2b50!important;font-size:1.12rem;font-weight:800}.priorities-overview{background:#f5f7fa}.priorities-heading{width:min(1120px,100%);margin:0 auto 2.5rem;text-align:center}.priorities-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;width:min(1120px,100%);margin:0 auto}.priorities-card{display:flex;flex-direction:column;align-items:flex-start;min-height:315px;padding:1.7rem;border:1px solid #dfe5ec;border-radius:1rem;background:#fff;box-shadow:0 13px 34px rgba(8,27,51,.06)}.priorities-icon{display:inline-grid;place-items:center;width:3.35rem;height:3.35rem;border-radius:999px;background:#eef2f7;color:#b8202e;font-size:1.25rem;font-weight:900}.priorities-card h3{margin:1.1rem 0 .5rem;color:#0b2b50;font-size:1.3rem;line-height:1.25}.priorities-card a{margin-top:auto;color:#b8202e;font-weight:800;text-decoration:none}.priorities-details{padding-top:3rem}.priorities-details-wrap{width:min(1120px,100%);margin:0 auto}.priorities-detail-row{display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.3fr);gap:3rem;align-items:center;padding:3.6rem 0;border-bottom:1px solid #e1e7ee;scroll-margin-top:110px}.priorities-detail-reverse{grid-template-columns:minmax(0,1.3fr) minmax(250px,.7fr)}.priorities-detail-reverse .priorities-detail-visual{order:2}.priorities-detail-visual{position:relative;display:grid;place-items:center;min-height:310px;overflow:hidden;border-radius:1rem;background:linear-gradient(145deg,rgba(7,31,74,.94),rgba(18,59,104,.82)),url('/images/houston-skyline.jpg') center/cover;color:#fff;box-shadow:0 18px 44px rgba(8,27,51,.16)}.priorities-detail-visual span{position:absolute;top:1.2rem;left:1.35rem;color:rgba(255,255,255,.62);font-weight:850;letter-spacing:.14em}.priorities-detail-visual strong{display:grid;place-items:center;width:7rem;height:7rem;border:2px solid rgba(255,255,255,.75);border-radius:999px;font-size:3rem}.priorities-detail-copy h3{margin:1.4rem 0 .4rem;color:#0b2b50}.priorities-detail-copy ul{display:grid;gap:.45rem;margin:.75rem 0 1.5rem;padding-left:1.2rem}.priorities-detail-copy li::marker{color:#b8202e}.priorities-vision{padding:1.25rem 1.4rem;border-left:5px solid #b8202e;background:#f5f7fa}.priorities-vision span{color:#b8202e;font-size:.76rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.priorities-vision p{margin:.35rem 0 0;color:#0b2b50;font-weight:750}.priorities-quote{background:#f5f7fa}.priorities-quote>div{width:min(850px,100%);margin:0 auto;text-align:center}.priorities-quote blockquote{margin:0;color:#0b2b50;font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4vw,3.25rem);font-style:italic;line-height:1.28}.priorities-signature{display:block;width:min(340px,72vw);height:auto;margin:1.8rem auto .2rem;opacity:.78}.priorities-quote p{margin:0;color:#607083;font-weight:750}.priorities-cta{display:grid;grid-template-columns:minmax(0,1.35fr) auto;gap:2.5rem;align-items:center;background:#0b2b50;color:#fff}.priorities-cta-copy{width:min(740px,100%);justify-self:end}.priorities-cta-eyebrow,.priorities-cta h2{color:#fff}.priorities-cta p{color:rgba(255,255,255,.82)}.priorities-cta-buttons{display:flex;flex-wrap:wrap;gap:.8rem}.priorities-button-primary,.priorities-button-secondary,.priorities-button-outline{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.78rem 1.2rem;border:2px solid transparent;border-radius:.4rem;font-weight:850;text-decoration:none}.priorities-button-primary{background:#b8202e;color:#fff}.priorities-button-secondary{background:#fff;color:#0b2b50}.priorities-button-outline{border-color:#fff;color:#fff}@media(max-width:920px){.priorities-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.priorities-detail-row,.priorities-detail-reverse{grid-template-columns:minmax(220px,.65fr) minmax(0,1.35fr)}.priorities-detail-reverse .priorities-detail-visual{order:0}.priorities-cta{grid-template-columns:1fr}.priorities-cta-copy,.priorities-cta-buttons{justify-self:center;text-align:center}}@media(max-width:720px){.priorities-hero{min-height:360px;background-position:58% center}.priorities-hero-inner{width:min(100% - 2rem,680px);padding:4rem 0}.priorities-intro,.priorities-overview,.priorities-details,.priorities-quote,.priorities-cta{padding:3.5rem 1rem}.priorities-intro-grid,.priorities-card-grid,.priorities-detail-row,.priorities-detail-reverse{grid-template-columns:1fr}.priorities-portrait-frame{max-width:420px;margin:0 auto}.priorities-card{min-height:auto}.priorities-detail-row{gap:1.6rem;padding:2.8rem 0}.priorities-detail-visual{min-height:250px}.priorities-cta-buttons{display:grid;grid-template-columns:1fr;width:min(100%,360px)}}
